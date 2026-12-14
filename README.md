@@ -1,16 +1,17 @@
-## Hi there 👋
+# Santiago García Sánchez
+ 
+[Portfolio](https://sgs2000.github.io/#/portafolio) · [LinkedIn](https://linkedin.com/in/santiago-garcía-sánchez-21b20a1a9) · [Email](mailto:santiagoesquel@gmail.com)
 
-<!--
-**SGS2000/SGS2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇪🇸 Soy Máster en Estadística para la Ciencia de Datos por la Universidad Carlos III de Madrid (UC3M) y Licenciado en Estadística por la Universidad Nacional de Rosario (UNR), con más de 5 años de trayectoria como analista de datos y consultor estadístico. Mi perfil abarca las distintas etapas del pipeline de datos: desde la extracción, depuración y transformación, pasando por el análisis exploratorio, hasta el desarrollo, ajuste y validación de modelos estadísticos y de machine learning. Comunico resultados y hallazgos relevantes a audiencias técnicas y no técnicas mediante la elaboración de informes, visualizaciones y dashboards interactivos. Además, cuento con experiencia en desarrollo de software y aplicaciones web.
 
-Here are some ideas to get you started:
+🇬🇧 I hold an MSc in Statistics for Data Science from Charles III University of Madrid (UC3M) and a Bachelor's degree in Statistics from the National University of Rosario (UNR), with over 5 years of professional experience as a Data Analyst and Statistical Consultant. My background spans the different stages of the data pipeline, from data extraction, cleaning, and transformation to exploratory data analysis and the development, fitting, and validation of statistical and machine learning models. I communicate relevant findings and insights to both technical and non-technical audiences through technical reports, data visualizations, and interactive dashboards. Additionally, I have experience in software and web application development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+- 📊 ![Python](https://img.shields.io/badge/Python-%233670A0.svg?style=plastic&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=plastic&logo=r&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-%230075ff.svg?style=plastic&logo=polars&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=keras&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![Plotly](https://img.shields.io/badge/Plotly-%237A76FF.svg?style=plastic&logo=plotly&logoColor=white)
+- 🌐 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-%23663399.svg?style=plastic&logo=css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/React-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) 
+- 💻 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?plastic&logo=php&logoColor=white) ![NodeJS](https://img.shields.io/badge/Node.JS-%236DA55F.svg?style=plastic&logo=node.js&logoColor=white)
+- 📑 ![LaTeX](https://img.shields.io/badge/LaTeX-%23008080.svg?style=plastic&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=plastic&logo=googlecolab&logoColor=black) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-%23FA0F00.svg?style=plastic&logo=jupyter&logoColor=white)
+- 💼 ![LibreOffice](https://img.shields.io/badge/LibreOffice-%2318A303.svg?style=plastic&logo=LibreOffice&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-%2334A853.svg?style=plastic&logo=googlesheets&logoColor=white)
+- 💾 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Duckdb](https://img.shields.io/badge/Duckdb-%23FFF000.svg?style=plastic&logo=duckdb&logoColor=black)
+- ⚙ ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=plastic&logo=postman&logoColor=white)
+- 🤖 ![Claude](https://img.shields.io/badge/Claude-%23D97757.svg?style=plastic&logo=claude&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-%238957E5.svg?style=plastic&logo=githubcopilot&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-%23000000.svg?style=plastic&logo=Cursor&logoColor=white)
